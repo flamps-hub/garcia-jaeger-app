@@ -1,6 +1,6 @@
 {
-"versao": "6.9.2",
-"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v6.9.2/GarciaJaeger-Setup.exe",
-"notas": "Anexar documentos em lote. Prazos para Trabalhos ou Atividades.",
-"sha256": "1780f0c5a5cbe3fdb5fd872b01f05dd84ad85925f0503eb6322f3d8b9bd2ed38"
+"versao": "6.9.3",
+"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v6.9.3/GarciaJaeger-Setup.exe",
+"notas": "Acerto de front end.",
+"sha256": "a19a3833e319833a80d7c29eeac7e0e4474321d9cf5f0e6c475c38aa2f81708e"
 }

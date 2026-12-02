@@ -1,6 +1,6 @@
 {
-"versao": "6.9.3",
-"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v6.9.3/GarciaJaeger-Setup.exe",
-"notas": "Acerto de front end.",
-"sha256": "a19a3833e319833a80d7c29eeac7e0e4474321d9cf5f0e6c475c38aa2f81708e"
+"versao": "6.9.5",
+"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v6.9.5/GarciaJaeger-Setup.exe",
+"notas": "Botão Atualizar Banco de Dados. Proposta Genérica incluída.",
+"sha256": "5fcd2d2dcd57e6d5a81aeb116ff7574c755ec91b729eadae2103734987cc23b0"
 }

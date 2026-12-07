@@ -1,6 +1,6 @@
 {
-"versao": "6.9.5",
-"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v6.9.5/GarciaJaeger-Setup.exe",
-"notas": "Botão Atualizar Banco de Dados. Proposta Genérica incluída.",
-"sha256": "5fcd2d2dcd57e6d5a81aeb116ff7574c755ec91b729eadae2103734987cc23b0"
+"versao": "6.9.7",
+"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v6.9.7/GarciaJaeger-Setup.exe",
+"notas": "Código único de cliente. Agenda vai para email do usuário cadastrado 0h.",
+"sha256": "9cc0d81b6f0b2a2b47dccbac47db3130a5acf0d8fda6e416c6ed8289fab0351b"
 }

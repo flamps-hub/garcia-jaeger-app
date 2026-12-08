@@ -1,6 +1,6 @@
 {
-"versao": "6.9.7",
-"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v6.9.7/GarciaJaeger-Setup.exe",
-"notas": "Código único de cliente. Agenda vai para email do usuário cadastrado 0h.",
-"sha256": "9cc0d81b6f0b2a2b47dccbac47db3130a5acf0d8fda6e416c6ed8289fab0351b"
+"versao": "6.9.8",
+"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v6.9.8/GarciaJaeger-Setup.exe",
+"notas": "Acesso parceiro web.",
+"sha256": "0851753e2d0af4f5ba05e305d85b12976f234c351a84ead0005d68ebc3afdaf1"
 }

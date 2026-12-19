@@ -1,6 +1,6 @@
 {
-"versao": "7.0.6",
-"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v7.0.6/GarciaJaeger-Setup.exe",
-"notas": "Atualização funil e trabalhos.",
-"sha256": "1c693388a6bb27cada6812990ff643187a1ddfaaacf3b2eb9e0b12d2d454ea9a"
+"versao": "7.0.9",
+"url": "https://github.com/flamps-hub/garcia-jaeger-app/releases/download/v7.0.9/GarciaJaeger-Setup.exe",
+"notas": "Função de arrasto de documentos.",
+"sha256": "f00bc53c197b22a06ec186a9db9745d6e29285603994e6b1349d3fcc6c65b898"
 }
